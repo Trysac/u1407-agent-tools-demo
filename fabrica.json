@@ -1,0 +1,1 @@
+{"lang": "typescript", "package": "@trysac/agent-tools-demo", "commands": {"install": [["npm", "install", "--no-audit", "--no-fund"], ["npx", "--no-install", "playwright", "install", "chromium"]], "check": [["npm", "run", "check"]]}}
