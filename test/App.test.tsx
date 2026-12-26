@@ -45,7 +45,10 @@ describe("App", () => {
     ask("Cancel order A-1002");
     const dialog = await screen.findByRole("alertdialog");
     expect(dialog.textContent).toContain("A-1002");
-    expect(document.activeElement?.textContent).toBe("Deny action");
+    // Focus moves in an effect, which may run after the dialog is already in the document.
+    await waitFor(() => {
+      expect(document.activeElement?.textContent).toBe("Deny action");
+    });
     expect(ordersRow("A-1002").textContent).toContain("processing");
     const other = screen.getByRole("button", { name: "Where is order A-1001?" });
     expect((other as HTMLButtonElement).disabled).toBe(true);
