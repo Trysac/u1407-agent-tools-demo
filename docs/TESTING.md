@@ -10,11 +10,10 @@ All tests are deterministic and run offline: the model is a replay of recorded r
 | Unit | `test/model.test.ts` | Request normalization and the replay model (recorded steps, denial answer, error quote, unknown requests). |
 | Unit | `test/errors.test.ts` | `clip` and `AgentToolsError` (code, name, 200-character message limit). |
 | Unit | `test/evals.test.ts` | Eval suite over the recordings, threshold validation, the case limit, and bad models that must fail. |
-| Unit | `test/greet.test.ts` | `greet` (trimmed name, empty name). |
 | Component | `test/App.test.tsx` | The page in jsdom: title and notice, find flow, confirm and deny flows with focus and disabled controls, refund and reset, typed requests and validation messages, eval report, release of a pending confirmation on unmount. |
 | Helpers | `test/helpers.ts` | `codeOf` and `asyncCodeOf` return the `AgentToolsError` code thrown by an action. |
 
-The template lists end-to-end and accessibility suites under `e2e/`. They were not part of the reviewed source tree, so this document does not describe their contents.
+End-to-end tests (`e2e/app.spec.ts`) and an axe accessibility scan of every route in `e2e/routes.ts` (`e2e/a11y.spec.ts`) run in Playwright against the production build.
 
 ## Evals
 

@@ -46,7 +46,6 @@ console.log(result.answer, result.trace.length);
 - `createReplayModel(source?)` returns a `Model` that replays recorded responses from `src/recordings.ts`.
 - `createOrderService(initial?, limit?)` returns the in-memory orders API. Reads return copies.
 - `runEvals(cases?, makeModel?, threshold?)` runs the eval cases and returns a report with `total`, `passed`, `score`, `threshold`, `meetsThreshold` and per-case `results`. `formatReport(report)` returns a one-line summary.
-- `greet(name)` returns `Hello, <name>!` for a trimmed non-empty name, otherwise `null`.
 
 ### Errors
 
