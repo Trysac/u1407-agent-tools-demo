@@ -1,14 +1,29 @@
 :root {
-  color: #111827;
+  font-family: system-ui, sans-serif;
+  color: #1a1a1a;
   background: #ffffff;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 1rem;
   line-height: 1.5;
 }
 
-.app {
-  max-width: 40rem;
-  margin: 0 auto;
-  padding: 2rem 1rem;
+h1,
+h2 {
+  line-height: 1.2;
+}
+
+.notice {
+  padding: 0.5rem 0.75rem;
+  border-left: 4px solid #0b4f9c;
+  background: #e8f0fb;
 }
 
 form {
@@ -19,24 +34,72 @@ form {
 }
 
 input {
-  font: inherit;
+  flex: 1 1 16rem;
   padding: 0.5rem;
-  border: 1px solid #4b5563;
-  border-radius: 0.25rem;
+  border: 1px solid #595959;
+  border-radius: 4px;
+  font: inherit;
 }
 
 button {
-  font: inherit;
-  padding: 0.5rem 1rem;
+  padding: 0.5rem 0.9rem;
+  border: 0;
+  border-radius: 4px;
   color: #ffffff;
-  background: #1d4ed8;
-  border: none;
-  border-radius: 0.25rem;
+  background: #0b4f9c;
+  font: inherit;
   cursor: pointer;
+}
+
+button:disabled {
+  background: #595959;
+  cursor: not-allowed;
 }
 
 button:focus-visible,
 input:focus-visible {
-  outline: 3px solid #f59e0b;
+  outline: 3px solid #b35900;
   outline-offset: 2px;
+}
+
+ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+section {
+  margin: 1rem 0;
+  padding: 0.75rem;
+  border: 2px solid #b35900;
+  background: #fff4e5;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  overflow-wrap: anywhere;
+  font-size: 0.9rem;
+}
+
+caption {
+  padding: 0.25rem 0;
+  text-align: left;
+  font-weight: 700;
+}
+
+th,
+td {
+  padding: 0.35rem;
+  border: 1px solid #767676;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: #eeeeee;
 }

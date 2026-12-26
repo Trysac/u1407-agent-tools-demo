@@ -1,17 +1,15 @@
 # @trysac/agent-tools-demo
 
-> Web assistant with a tool-using agent over a demo orders API, human confirmation before actions, traces and evals Web app built with Vite, React and TypeScript, with a live demo on GitHub Pages. MIT.
+> Web assistant with a tool-using agent over a demo orders API, human confirmation before actions, traces and evals. Web app built with Vite, React and TypeScript; keyless replay demo. MIT.
 
 ## Docs
 
-- [README](README.md): problem, live demo and development commands
-- [AGENTS.md](AGENTS.md): commands, folder map, conventions and limits for contributors and agents
-- [Architecture](docs/ARCHITECTURE.md): modules, boundaries and the build
-- [Testing](docs/TESTING.md): unit, end-to-end, accessibility and Lighthouse gates
-- [Decisions](docs/decisions/0001-record-architecture-decisions.md): architecture decision records
+- [README](README.md): problem, installation, usage and public API
+- [Architecture](docs/ARCHITECTURE.md): modules, agent loop and demo mode
+- [Testing](docs/TESTING.md): test files and the eval suite
+- [Security](docs/SECURITY.md): threat model with defended and undefended cases
 
 ## Optional
 
 - [Stack](docs/STACK.md): tools used and discarded
 - [Project record](docs/PROJECT.md): objective, scope, timeline and effort metrics
-- [Changelog](CHANGELOG.md)
